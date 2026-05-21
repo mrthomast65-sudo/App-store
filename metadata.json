@@ -1,0 +1,6 @@
+{
+  "name": "Our Package",
+  "description": "Premium neural gear and experimental hardware distributor. Powering the electric revolution with sub-atomic logic and quantum infrastructure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
